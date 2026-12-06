@@ -1,0 +1,278 @@
+CREATE DATABASE
+You are now connected to database "sales_marketing" as user "gpadmin".
+BEGIN
+ pg_advisory_xact_lock 
+-----------------------
+ 
+(1 row)
+
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE SCHEMA
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+psql:/tmp/sales/sql/01_schema.sql:53: NOTICE:  table has parent, setting distribution columns to match parent table
+CREATE TABLE
+psql:/tmp/sales/sql/01_schema.sql:55: NOTICE:  table has parent, setting distribution columns to match parent table
+CREATE TABLE
+psql:/tmp/sales/sql/01_schema.sql:57: NOTICE:  table has parent, setting distribution columns to match parent table
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+psql:/tmp/sales/sql/01_schema.sql:89: NOTICE:  table has parent, setting distribution columns to match parent table
+CREATE TABLE
+psql:/tmp/sales/sql/01_schema.sql:91: NOTICE:  table has parent, setting distribution columns to match parent table
+CREATE TABLE
+psql:/tmp/sales/sql/01_schema.sql:93: NOTICE:  table has parent, setting distribution columns to match parent table
+CREATE TABLE
+TRUNCATE TABLE
+INSERT 0 180
+INSERT 0 5
+INSERT 0 15
+CREATE FUNCTION
+ setseed 
+---------
+ 
+(1 row)
+
+INSERT 0 5347
+INSERT 0 1200
+INSERT 0 480
+TRUNCATE TABLE
+INSERT 0 180
+INSERT 0 5
+INSERT 0 15
+INSERT 0 1200
+INSERT 0 5347
+INSERT 0 480
+ANALYZE
+ANALYZE
+ANALYZE
+INSERT 0 480
+ANALYZE
+DO
+SELECT 179
+SELECT 480
+DO
+                         checks                         | mart_rows | completed_orders | newly_acquired |   spend   |  revenue   
+--------------------------------------------------------+-----------+------------------+----------------+-----------+------------
+ PASS: minima, relationships, baskets and every CDM row |       480 |              985 |            179 | 679391.19 | 5677519.01
+(1 row)
+
+COMMIT
+ campaign_id |    campaign     |  spend   |  revenue  |  roi   
+-------------+-----------------+----------+-----------+--------
+           1 | Термосы         | 19345.08 | 363123.05 | 17.771
+           2 | Городской дождь | 25176.00 | 393307.40 | 14.622
+           4 | Велонеделя      | 34408.00 | 379501.17 | 10.029
+           5 | Фонари          | 41427.29 | 412316.64 |  8.953
+           7 | Обувь           | 47569.44 | 429314.58 |  8.025
+(5 rows)
+
+ campaign_id |    campaign     |  budget  |  actual   |  balance  | used_pct 
+-------------+-----------------+----------+-----------+-----------+----------
+          14 | Гермомешки      | 88800.00 | 116893.10 | -28093.10 |    131.6
+           5 | Фонари          | 42000.00 |  41427.29 |    572.71 |     98.6
+          15 | Утренний бег    | 94000.00 |  91695.51 |   2304.49 |     97.5
+           2 | Городской дождь | 26400.00 |  25176.00 |   1224.00 |     95.4
+           9 | Лёгкий багаж    | 62800.00 |  59335.87 |   3464.13 |     94.5
+           4 | Велонеделя      | 36800.00 |  34408.00 |   2392.00 |     93.5
+           6 | Лыжные выходные | 47200.00 |  43667.62 |   3532.38 |     92.5
+          10 | Треккинг        | 68000.00 |  62453.75 |   5546.25 |     91.8
+          11 | Первая ночёвка  | 73200.00 |  67011.28 |   6188.72 |     91.5
+           1 | Термосы         | 21200.00 |  19345.08 |   1854.92 |     91.3
+           7 | Обувь           | 52400.00 |  47569.44 |   4830.56 |     90.8
+          12 | Компас          | 78400.00 |  70408.25 |   7991.75 |     89.8
+           3 | Хайкинг         | 31600.00 |      0.00 |  31600.00 |      0.0
+           8 | Пикник          | 57600.00 |      0.00 |  57600.00 |      0.0
+          13 | Перчатки        | 83600.00 |      0.00 |  83600.00 |      0.0
+(15 rows)
+
+ campaign_id |    campaign     | new_customers | completed_orders | new_orders_pct | acquisition_cost 
+-------------+-----------------+---------------+------------------+----------------+------------------
+           3 | Хайкинг         |            40 |               78 |           51.3 |             0.00
+           1 | Термосы         |            34 |               62 |           54.8 |           568.97
+           2 | Городской дождь |            34 |               70 |           48.6 |           740.47
+           4 | Велонеделя      |            26 |               62 |           41.9 |          1323.38
+           5 | Фонари          |            20 |               66 |           30.3 |          2071.36
+           7 | Обувь           |             8 |               71 |           11.3 |          5946.18
+           8 | Пикник          |             5 |               49 |           10.2 |             0.00
+          10 | Треккинг        |             4 |               75 |            5.3 |         15613.44
+           6 | Лыжные выходные |             3 |               54 |            5.6 |         14555.87
+           9 | Лёгкий багаж    |             2 |               64 |            3.1 |         29667.94
+          13 | Перчатки        |             2 |               79 |            2.5 |             0.00
+          12 | Компас          |             1 |               58 |            1.7 |         70408.25
+          11 | Первая ночёвка  |             0 |               78 |            0.0 |                 
+          14 | Гермомешки      |             0 |               52 |            0.0 |                 
+          15 | Утренний бег    |             0 |               67 |            0.0 |                 
+(15 rows)
+
+ channel_id |  channel   | orders | new_customers |   spend   |  revenue   |  roi  
+------------+------------+--------+---------------+-----------+------------+-------
+          5 | Сообщества |    208 |            24 | 195576.55 | 1258858.33 | 5.437
+          3 | Рассылки   |    206 |            47 |      0.00 | 1150202.03 |      
+          1 | Поиск      |    194 |            37 | 130023.98 | 1117420.04 | 7.594
+          2 | Видео      |    199 |            43 | 143153.69 | 1115157.60 | 6.790
+          4 | Партнёры   |    178 |            28 | 210636.97 | 1035881.01 | 3.918
+(5 rows)
+
+                                                                                          version                                                                                           
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ PostgreSQL 12.12 (Greenplum Database 7.0.0 build dev) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0, 64-bit compiled on Jan 15 2026 18:38:45 Bhuvnesh C.
+(1 row)
+
+ gp_segment_id | orders 
+---------------+--------
+             0 |    600
+             1 |    600
+(2 rows)
+
+ gp_segment_id | mart_rows 
+---------------+-----------
+             0 |       287
+             1 |       193
+(2 rows)
+
+ layer |       relname       | amname 
+-------+---------------------+--------
+ dds   | dim_campaigns       | heap
+ dds   | dim_channels        | heap
+ dds   | dim_customers       | heap
+ dds   | fact_campaign_spend | heap
+ dds   | fact_order_items    | heap
+ dds   | fact_orders_202601  | heap
+ dds   | fact_orders_202602  | heap
+ dds   | fact_orders_202603  | heap
+ cdm   | dm_sales_202601     | heap
+ cdm   | dm_sales_202602     | heap
+ cdm   | dm_sales_202603     | heap
+(11 rows)
+
+SET
+                                              QUERY PLAN                                              
+------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=3.31..3.32 rows=1 width=64)
+   ->  Gather Motion 2:1  (slice1; segments: 2)  (cost=3.24..3.28 rows=2 width=64)
+         ->  Partial Aggregate  (cost=3.24..3.25 rows=1 width=64)
+               ->  Seq Scan on dm_sales_202602  (cost=0.00..2.68 rows=112 width=15)
+                     Filter: ((report_dt >= '2026-02-01'::date) AND (report_dt < '2026-03-01'::date))
+ Optimizer: Postgres-based planner
+(6 rows)
+
+                                                           QUERY PLAN                                                           
+--------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=3.31..3.32 rows=1 width=64) (actual time=0.612..0.613 rows=1 loops=1)
+   ->  Gather Motion 2:1  (slice1; segments: 2)  (cost=3.24..3.28 rows=2 width=64) (actual time=0.600..0.602 rows=2 loops=1)
+         ->  Partial Aggregate  (cost=3.24..3.25 rows=1 width=64) (actual time=0.191..0.191 rows=1 loops=1)
+               ->  Seq Scan on dm_sales_202602  (cost=0.00..2.68 rows=112 width=15) (actual time=0.014..0.097 rows=161 loops=1)
+                     Filter: ((report_dt >= '2026-02-01'::date) AND (report_dt < '2026-03-01'::date))
+ Optimizer: Postgres-based planner
+ Planning Time: 0.285 ms
+   (slice0)    Executor memory: 38K bytes.
+   (slice1)    Executor memory: 22K bytes avg x 2 workers, 22K bytes max (seg1).
+ Memory used:  128000kB
+ Execution Time: 1.145 ms
+(11 rows)
+
+                                                      QUERY PLAN                                                      
+----------------------------------------------------------------------------------------------------------------------
+ Gather Motion 1:1  (slice1; segments: 1)  (cost=0.00..5.16 rows=1 width=7) (actual time=0.223..0.223 rows=1 loops=1)
+   ->  Seq Scan on fact_orders_202602  (cost=0.00..5.14 rows=1 width=7) (actual time=0.027..0.039 rows=1 loops=1)
+         Filter: ((order_id = 3) AND (order_dt = '2026-02-06'::date))
+         Rows Removed by Filter: 288
+ Optimizer: Postgres-based planner
+ Planning Time: 0.106 ms
+   (slice0)    Executor memory: 16K bytes.
+   (slice1)    Executor memory: 13K bytes (seg0).
+ Memory used:  128000kB
+ Execution Time: 0.436 ms
+(10 rows)
+
+SELECT 138000
+ANALYZE
+                                                       QUERY PLAN                                                       
+------------------------------------------------------------------------------------------------------------------------
+ Gather Motion 1:1  (slice1; segments: 1)  (cost=0.00..955.52 rows=1 width=7) (actual time=4.225..4.226 rows=1 loops=1)
+   ->  Seq Scan on february_index_demo  (cost=0.00..955.50 rows=1 width=7) (actual time=0.037..3.927 rows=1 loops=1)
+         Filter: (order_id = 3)
+         Rows Removed by Filter: 68977
+ Optimizer: Postgres-based planner
+ Planning Time: 0.065 ms
+   (slice0)    Executor memory: 15K bytes.
+   (slice1)    Executor memory: 13K bytes (seg0).
+ Memory used:  128000kB
+ Execution Time: 4.568 ms
+(10 rows)
+
+CREATE INDEX
+                                                                         QUERY PLAN                                                                         
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Gather Motion 1:1  (slice1; segments: 1)  (cost=0.17..8.21 rows=1 width=7) (actual time=0.494..0.495 rows=1 loops=1)
+   ->  Index Scan using february_index_demo_order_id_idx on february_index_demo  (cost=0.17..8.19 rows=1 width=7) (actual time=0.083..0.083 rows=1 loops=1)
+         Index Cond: (order_id = 3)
+ Optimizer: Postgres-based planner
+ Planning Time: 0.148 ms
+   (slice0)    Executor memory: 16K bytes.
+   (slice1)    Executor memory: 42K bytes (seg0).
+ Memory used:  128000kB
+ Execution Time: 0.839 ms
+(9 rows)
+
+DROP TABLE
+SELECT 5347
+ANALYZE
+                                                                   QUERY PLAN                                                                   
+------------------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=73.13..73.14 rows=1 width=32) (actual time=4.349..4.351 rows=1 loops=1)
+   ->  Gather Motion 2:1  (slice1; segments: 2)  (cost=73.07..73.11 rows=2 width=32) (actual time=4.337..4.341 rows=2 loops=1)
+         ->  Partial Aggregate  (cost=73.07..73.08 rows=1 width=32) (actual time=4.013..4.015 rows=1 loops=1)
+               ->  Hash Join  (cost=8.59..63.85 rows=1230 width=10) (actual time=1.960..3.609 rows=1288 loops=1)
+                     Hash Cond: (i.order_id = o.order_id)
+                     Extra Text: (seg0)   Hash chain length 1.0 avg, 1 max, using 289 of 524288 buckets.
+                     ->  Seq Scan on fact_order_items i  (cost=0.00..34.73 rows=2674 width=14) (actual time=0.025..0.214 rows=2676 loops=1)
+                     ->  Hash  (cost=5.14..5.14 rows=276 width=4) (actual time=0.113..0.114 rows=289 loops=1)
+                           Buckets: 524288  Batches: 1  Memory Usage: 4107kB
+                           ->  Seq Scan on fact_orders_202602 o  (cost=0.00..5.14 rows=276 width=4) (actual time=0.026..0.059 rows=289 loops=1)
+                                 Filter: ((order_dt >= '2026-02-01'::date) AND (order_dt < '2026-03-01'::date))
+ Optimizer: Postgres-based planner
+ Planning Time: 0.321 ms
+   (slice0)    Executor memory: 48K bytes.
+   (slice1)    Executor memory: 4162K bytes avg x 2 workers, 4162K bytes max (seg0).  Work_mem: 4107K bytes max.
+ Memory used:  128000kB
+ Execution Time: 4.771 ms
+(17 rows)
+
+                                                                         QUERY PLAN                                                                         
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=84.86..84.87 rows=1 width=32) (actual time=6.662..6.664 rows=1 loops=1)
+   ->  Gather Motion 2:1  (slice1; segments: 2)  (cost=84.80..84.84 rows=2 width=32) (actual time=4.661..6.648 rows=2 loops=1)
+         ->  Partial Aggregate  (cost=84.80..84.81 rows=1 width=32) (actual time=4.431..4.434 rows=1 loops=1)
+               ->  Hash Join  (cost=20.32..75.58 rows=1230 width=10) (actual time=3.428..4.808 rows=1254 loops=1)
+                     Hash Cond: (i.order_id = o.order_id)
+                     Extra Text: (seg1)   Hash chain length 1.0 avg, 1 max, using 552 of 524288 buckets.
+                     ->  Seq Scan on items_random i  (cost=0.00..34.73 rows=2674 width=14) (actual time=0.034..0.226 rows=2684 loops=1)
+                     ->  Hash  (cost=13.42..13.42 rows=552 width=4) (actual time=1.481..1.482 rows=552 loops=1)
+                           Buckets: 524288  Batches: 1  Memory Usage: 4116kB
+                           ->  Broadcast Motion 2:2  (slice2; segments: 2)  (cost=0.00..13.42 rows=552 width=4) (actual time=0.032..1.279 rows=552 loops=1)
+                                 ->  Seq Scan on fact_orders_202602 o  (cost=0.00..5.14 rows=276 width=4) (actual time=0.184..0.305 rows=289 loops=1)
+                                       Filter: ((order_dt >= '2026-02-01'::date) AND (order_dt < '2026-03-01'::date))
+ Optimizer: Postgres-based planner
+ Planning Time: 0.389 ms
+   (slice0)    Executor memory: 51K bytes.
+   (slice1)    Executor memory: 4166K bytes avg x 2 workers, 4166K bytes max (seg0).  Work_mem: 4116K bytes max.
+   (slice2)    Executor memory: 38K bytes avg x 2 workers, 38K bytes max (seg0).
+ Memory used:  128000kB
+ Execution Time: 12.176 ms
+(19 rows)
+
+DROP TABLE
+RESET

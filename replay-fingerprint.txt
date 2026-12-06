@@ -1,0 +1,5 @@
+PASS identical SHA-256 for 160 ordered catalogue prices on replay
+269d8588e716f403c8eb4a368b83a8bf1c1e2507dca0fec69008f3e55e6b7ecd
+
+PASS identical SHA-256 for 480 ordered CDM rows on replay
+87f57604f3f32a5f9e0a90c947f0d99e54d47d7a386e314c7850984deffa74e8
